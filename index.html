@@ -3,34 +3,47 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mari Trini Yoga</title>
+    <title>Mari Trini Yoga - Gestión Alumnas</title>
+
     <style>
-        body { font-family: sans-serif; padding: 20px; line-height: 1.6; }
-        h1 { color: #333; }
-        .section { margin-top: 20px; border-top: 1px solid #ccc; padding-top: 10px; }
-    </style>
+        * { box-sizing: border-box; font-family: sans-serif; }
+        body { margin: 0; padding: 15px; background: #fdfbf7;
+        header { text-align: center; margin-bottom: 20px; border-bottom: 1px solid #eee; padding-bottom: 10px; }
+        header h1 { color: #2d5a4c; margin: 0; }
+        .logo { font-size: 1.5rem; font-weight: bold; }
+        .grid { display: flex; flex-direction: column; gap: 15px; }
+        .card { background: #fff; padding: 15px; border-radius: 8px; box-shadow: 0 1px 3px rgba(0,0,0,0.1); }
+        .card h2 { margin-top: 0; font-size: 1.1rem; color: #333; }
+        .form-group { margin-bottom: 10px; }
+        .input-field { width: 100%; padding: 8px; margin-top: 4px; border: 1px solid #ccc; border-radius: 4px; }
+        button { background: #2d5a4c; color: white; padding: 10px; border: none; border-radius: 4px; cursor: pointer; width: 100%; }
+        button:hover { background: #23463a; }
+        .stat-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 10px; }
+        .stat-box { background: #f4f1ea; padding: 10px; border-radius: 4px; text-align: center; }
+        .stat-box span { display: block; font-size: 1.2rem; font-weight: bold; color: #2d5a4c; }
+        .list { margin-top: 15px; }
+        .list-item { border-bottom: 1px solid #eee; padding: 8px 0; display: flex; justify-content: space-between; font-size: 0.9rem; }
+        </style>
 </head>
 <body>
-    <h1>Mari Trini Yoga</h1>
-    <p><strong>Control de alumnas · Asistencias · Pagos</strong></p>
-    
-    <div class="section">
-        <h2>Resumen del mes</h2>
-        <p>Alumnas activas: 0</p>
-        <p>Asistencias: 0</p>
-        <p>Cobrado: 0 €</p>
-        <p>Pendiente*: 0 €</p>
-        <p><small>*Pendiente calculado según las tarifas mensuales/bonos configurados.</small></p>
-    </div>
 
-    <div class="section">
-        <h3>Calendario habitual</h3>
-        <p>Lunes y miércoles. Los viernes se añaden solo cuando haya una recuperación.</p>
-    </div>
+    <header>
+        <div class="logo">Mari Trini Yoga</div>
+    </header>
 
-    <div class="section">
-        <h3>Importante</h3>
-        <p>Los datos se guardan en el almacenamiento de este navegador en este iPhone. No borres los datos de Safari ni uses navegación privada. Exporta copias desde Ajustes con regularidad.</p>
-    </div>
-</body>
-</html>
+    <!-- Sección Asistencias y Pagos -->
+    <div class="grid">
+        <div class="card">
+            <h2>Registrar Alumna</h2>
+            <div class="form-group">
+                <label>Nombre de la Alumna</label>
+                <input type="text" id="studentName" class="input-field">
+            </div>
+            <div class="form-group">
+                <label>Tipo de Tarifa</label>
+                <input type="text" id="studentRate" class="input-field">
+            </div>
+            <button onclick="addStudent()">Registrar</td>
+
+            </div>
+            <button onclick="addStudent()">
